@@ -4,32 +4,42 @@
 
 <p align="center"><strong>English</strong> &nbsp; · &nbsp; <a href="./README.uz.md">O‘zbekcha</a></p>
 
-# 💫 About Me
+<table>
+  <tr>
+    <td width="1000"><h3>About Me</h3></td>
+  </tr>
+  <tr>
+    <td>
+      <p><strong>I'm a second-year Artificial Intelligence student at Al-Khwarizmi University (AKHU) in Uzbekistan.</strong></p>
+      <p>I have two years of hands-on programming experience and a strong passion for building intelligent, practical software.</p>
+      <p>I'm particularly interested in <strong>Artificial Intelligence, Machine Learning, Data Science, and Full-Stack Development</strong>. I enjoy turning ideas into working applications, from designing intuitive user interfaces to developing backend systems and deploying real-world products.</p>
+      <p>My long-term goal is to become an <strong>AI Engineer</strong> and build intelligent systems that solve meaningful problems and improve people's everyday lives.</p>
+      <p>
+        🎓 Studying Artificial Intelligence at AKHU<br>
+        🚀 Building web platforms and Android applications<br>
+        🧠 Exploring Machine Learning and Data Science<br>
+        🌱 Currently improving my Django and SQL skills<br>
+        💡 Interested in startups, innovation and entrepreneurship<br>
+        🤝 Open to internships, collaborations and hackathons<br>
+        🎯 Working towards becoming an AI Engineer<br>
+        📍 Based in Uzbekistan
+      </p>
+    </td>
+  </tr>
+</table>
 
-## I'm a second-year Artificial Intelligence student at Al-Khwarizmi University (AKHU) in Uzbekistan.
-
-### I have two years of hands-on programming experience and a strong passion for building intelligent, practical software.
-
-### I'm particularly interested in Artificial Intelligence, Machine Learning, Data Science, and Full-Stack Development. I enjoy turning ideas into working applications, from designing intuitive user interfaces to developing backend systems and deploying real-world products.
-
-### My long-term goal is to become an AI Engineer and build intelligent systems that solve meaningful problems and improve people's everyday lives.
-
-<h3>
-  🎓 Studying Artificial Intelligence at AKHU<br>
-  🚀 Building web platforms and Android applications<br>
-  🧠 Exploring Machine Learning and Data Science<br>
-  🌱 Currently improving my Django and SQL skills<br>
-  💡 Interested in startups, innovation and entrepreneurship<br>
-  🤝 Open to internships, collaborations and hackathons<br>
-  🎯 Working towards becoming an AI Engineer<br>
-  📍 Based in Uzbekistan
-</h3>
-
-# 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://t.me/miracle_1204"><img src="./assets/social/telegram.svg" alt="Telegram" width="44" height="44"></a>&emsp;&thinsp;<a href="https://www.instagram.com/student.ai_07_"><img src="./assets/social/instagram.svg" alt="Instagram" width="44" height="44"></a>&emsp;&thinsp;<a href="https://www.linkedin.com/in/mirzobek-qurbanbayev-465a60392"><img src="./assets/social/linkedin.svg" alt="LinkedIn" width="44" height="44"></a>
-</p>
+<table>
+  <tr>
+    <td width="1000"><h3>Connect With Me</h3></td>
+  </tr>
+  <tr>
+    <td>
+      <p align="center">
+        <a href="https://t.me/miracle_1204"><img src="./assets/social/telegram.svg" alt="Telegram" width="44" height="44"></a>&emsp;&thinsp;<a href="https://www.instagram.com/student.ai_07_"><img src="./assets/social/instagram.svg" alt="Instagram" width="44" height="44"></a>&emsp;&thinsp;<a href="https://www.linkedin.com/in/mirzobek-qurbanbayev-465a60392"><img src="./assets/social/linkedin.svg" alt="LinkedIn" width="44" height="44"></a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 # 🚀 Featured Projects
 

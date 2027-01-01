@@ -4,32 +4,42 @@
 
 <p align="center"><a href="https://github.com/mirzobek1204">English</a> &nbsp; · &nbsp; <strong>O‘zbekcha</strong></p>
 
-# 💫 Men haqimda
+<table>
+  <tr>
+    <td width="1000"><h3>Men haqimda</h3></td>
+  </tr>
+  <tr>
+    <td>
+      <p><strong>O‘zbekistondagi Al-Xorazmiy universitetida (AKHU) sun’iy intellekt yo‘nalishining ikkinchi kursida o‘qiyman.</strong></p>
+      <p>Ikki yildan beri dasturlash bilan shug‘ullanaman. Odamlarga kundalik ishlarida yordam beradigan aqlli dasturlar yaratishni yaxshi ko‘raman.</p>
+      <p><strong>Sun’iy intellekt, mashinaviy o‘rganish, ma’lumotlar tahlili va full-stack dasturlashga qiziqaman</strong>. G‘oyani ishlaydigan ilovaga aylantirishning har bir bosqichi menga yoqadi. Interfeysni loyihalayman, server qismini yozaman va ilovani ishga tushiraman.</p>
+      <p>Maqsadim <strong>AI muhandisi</strong> bo‘lib, odamlarning kundalik hayotini yengillashtiradigan tizimlar yaratish.</p>
+      <p>
+        🎓 AKHU’da sun’iy intellekt yo‘nalishida o‘qiyman<br>
+        🚀 Veb-platformalar va Android ilovalarini yarataman<br>
+        🧠 Mashinaviy o‘rganish va Data Science’ni o‘rganyapman<br>
+        🌱 Django va SQL bo‘yicha bilimlarimni chuqurlashtiryapman<br>
+        💡 Startaplar, innovatsiyalar va tadbirkorlikka qiziqaman<br>
+        🤝 Amaliyot, hamkorlik va xakatonlarda qatnashishga tayyorman<br>
+        🎯 AI muhandisi bo‘lish uchun izlanaman<br>
+        📍 O‘zbekistonda yashayman
+      </p>
+    </td>
+  </tr>
+</table>
 
-## O‘zbekistondagi Al-Xorazmiy universitetida (AKHU) sun’iy intellekt yo‘nalishining ikkinchi kursida o‘qiyman.
-
-### Ikki yildan beri dasturlash bilan shug‘ullanaman. Odamlarga kundalik ishlarida yordam beradigan aqlli dasturlar yaratishni yaxshi ko‘raman.
-
-### Sun’iy intellekt, mashinaviy o‘rganish, ma’lumotlar tahlili va full-stack dasturlashga qiziqaman. G‘oyani ishlaydigan ilovaga aylantirishning har bir bosqichi menga yoqadi. Interfeysni loyihalayman, server qismini yozaman va ilovani ishga tushiraman.
-
-### Maqsadim AI muhandisi bo‘lib, odamlarning kundalik hayotini yengillashtiradigan tizimlar yaratish.
-
-<h3>
-  🎓 AKHU’da sun’iy intellekt yo‘nalishida o‘qiyman<br>
-  🚀 Veb-platformalar va Android ilovalarini yarataman<br>
-  🧠 Mashinaviy o‘rganish va Data Science’ni o‘rganyapman<br>
-  🌱 Django va SQL bo‘yicha bilimlarimni chuqurlashtiryapman<br>
-  💡 Startaplar, innovatsiyalar va tadbirkorlikka qiziqaman<br>
-  🤝 Amaliyot, hamkorlik va xakatonlarda qatnashishga tayyorman<br>
-  🎯 AI muhandisi bo‘lish uchun izlanaman<br>
-  📍 O‘zbekistonda yashayman
-</h3>
-
-# 🌐 Bog‘lanish
-
-<p align="center">
-  <a href="https://t.me/miracle_1204"><img src="./assets/social/telegram.svg" alt="Telegram" width="44" height="44"></a>&emsp;&thinsp;<a href="https://www.instagram.com/student.ai_07_"><img src="./assets/social/instagram.svg" alt="Instagram" width="44" height="44"></a>&emsp;&thinsp;<a href="https://www.linkedin.com/in/mirzobek-qurbanbayev-465a60392"><img src="./assets/social/linkedin.svg" alt="LinkedIn" width="44" height="44"></a>
-</p>
+<table>
+  <tr>
+    <td width="1000"><h3>Bog‘lanish</h3></td>
+  </tr>
+  <tr>
+    <td>
+      <p align="center">
+        <a href="https://t.me/miracle_1204"><img src="./assets/social/telegram.svg" alt="Telegram" width="44" height="44"></a>&emsp;&thinsp;<a href="https://www.instagram.com/student.ai_07_"><img src="./assets/social/instagram.svg" alt="Instagram" width="44" height="44"></a>&emsp;&thinsp;<a href="https://www.linkedin.com/in/mirzobek-qurbanbayev-465a60392"><img src="./assets/social/linkedin.svg" alt="LinkedIn" width="44" height="44"></a>
+      </p>
+    </td>
+  </tr>
+</table>
 
 # 🚀 Tanlangan loyihalar
 
