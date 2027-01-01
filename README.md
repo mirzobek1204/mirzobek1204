@@ -1,6 +1,8 @@
-<h1 align="center">Hi there, I'm Mirzobek Qurbanbayev 👋</h1>
+<p align="center">
+  <img src="./assets/intro.svg" width="100%" height="176" alt="Hi there, I'm Mirzobek Qurbanbayev 👋 — Aspiring AI Engineer | Full-Stack Developer | UI/UX Enthusiast">
+</p>
 
-<h2 align="center">Aspiring AI Engineer | Full-Stack Developer | UI/UX Enthusiast</h2>
+<p align="center"><strong>English</strong> &nbsp; · &nbsp; <a href="./README.uz.md">O‘zbekcha</a></p>
 
 # 💫 About Me
 
@@ -25,7 +27,9 @@
 
 # 🌐 Connect With Me
 
-## [LinkedIn](https://www.linkedin.com/in/mirzobek-qurbanbayev-465a60392/) · [Telegram](https://t.me/miracle_1204) · [Resume](https://mirzobek1204.github.io/Portfolio_website/resume/Mirzobek-Qurbanbayev.pdf)
+<p align="center">
+  <a href="https://t.me/miracle_1204"><img src="./assets/social/telegram.svg" alt="Telegram" width="44" height="44"></a>&emsp;&thinsp;<a href="https://www.instagram.com/student.ai_07_"><img src="./assets/social/instagram.svg" alt="Instagram" width="44" height="44"></a>&emsp;&thinsp;<a href="https://www.linkedin.com/in/mirzobek-qurbanbayev-465a60392"><img src="./assets/social/linkedin.svg" alt="LinkedIn" width="44" height="44"></a>
+</p>
 
 # 🚀 Featured Projects
 

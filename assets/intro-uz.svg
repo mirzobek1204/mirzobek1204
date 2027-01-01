@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="176" role="img" aria-labelledby="title desc" xml:lang="uz">
+  <title id="title">Salom, men Mirzobek Qurbanbayev 👋</title>
+  <desc id="desc">Bo‘lajak AI muhandisi | Full-stack dasturchi | UI/UX ixlosmandi</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2=".82">
+      <stop stop-color="#102d4e"/><stop offset=".45" stop-color="#0b1829"/><stop offset="1" stop-color="#0b3935"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#66c7ff"/><stop offset=".45" stop-color="#5fa7ff" stop-opacity=".12"/><stop offset="1" stop-color="#92ffce"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="100%" height="176" rx="17"/></clipPath>
+  </defs>
+  <style>
+    text { text-anchor:middle; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; fill:#f7fbff; font-weight:600; font-size:28px }
+    .role { font-size:21px; fill:#b2f5da }
+    .compact,.phone { display:none }
+    @media (max-width:720px) {
+      .wide { display:none } .compact { display:inline }
+    }
+    @media (max-width:610px) {
+      .compact { display:none } .phone { display:inline }
+      text { font-size:clamp(18px,7.1vw,28px) }
+      .role { font-size:clamp(16px,5.4vw,21px) }
+      .lines { opacity:.5 }
+    }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="100%" height="176" fill="url(#sky)"/>
+    <svg width="100%" height="176" viewBox="0 0 846 176" preserveAspectRatio="none" class="lines">
+      <g fill="none" stroke="url(#wave)" stroke-width="1">
+        <path opacity="0.11" d="M-5 15 C142 -30 144 69 355 -12 M475 192 C640 91 722 255 858 74"/>
+        <path opacity="0.14" d="M-5 23 C142 -26 144 65 355 -12 M475 192 C640 96 722 248 858 82"/>
+        <path opacity="0.16" d="M-5 31 C142 -22 144 61 355 -12 M475 192 C640 101 722 241 858 90"/>
+        <path opacity="0.19" d="M-5 39 C142 -18 144 57 355 -12 M475 192 C640 106 722 234 858 98"/>
+        <path opacity="0.22" d="M-5 47 C142 -14 144 53 355 -12 M475 192 C640 111 722 227 858 106"/>
+        <path opacity="0.24" d="M-5 55 C142 -10 144 49 355 -12 M475 192 C640 116 722 220 858 114"/>
+        <path opacity="0.27" d="M-5 63 C142 -6 144 45 355 -12 M475 192 C640 121 722 213 858 122"/>
+        <path opacity="0.30" d="M-5 71 C142 -2 144 41 355 -12 M475 192 C640 126 722 206 858 130"/>
+        <path opacity="0.33" d="M-5 79 C142 2 144 37 355 -12 M475 192 C640 131 722 199 858 138"/>
+        <path opacity="0.35" d="M-5 87 C142 6 144 33 355 -12 M475 192 C640 136 722 192 858 146"/>
+      </g>
+      <g fill="#a5edff"><circle cx="56" cy="41" r="2.5"/><circle cx="183" cy="29" r="1.5"/><circle cx="765" cy="142" r="2.5" fill="#99fad0"/></g>
+    </svg>
+  </g>
+  <g class="wide">
+    <text x="50%" y="77">Salom, men Mirzobek Qurbanbayev 👋</text>
+    <text class="role" x="50%" y="119">Bo‘lajak AI muhandisi | Full-stack dasturchi | UI/UX ixlosmandi</text>
+  </g>
+  <g class="compact">
+    <text x="50%" y="61">Salom, men Mirzobek Qurbanbayev 👋</text>
+    <text class="role" x="50%" y="102">Bo‘lajak AI muhandisi | Full-stack dasturchi</text>
+    <text class="role" x="50%" y="131">UI/UX ixlosmandi</text>
+  </g>
+  <g class="phone">
+    <text x="50%" y="34">Salom, men 👋</text>
+    <text x="50%" y="66">Mirzobek Qurbanbayev</text>
+    <text class="role" x="50%" y="100">Bo‘lajak AI muhandisi</text>
+    <text class="role" x="50%" y="127">Full-stack dasturchi</text>
+    <text class="role" x="50%" y="154">UI/UX ixlosmandi</text>
+  </g>
+</svg>
