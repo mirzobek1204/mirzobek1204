@@ -4,56 +4,59 @@
 
 # 💫 About Me
 
-### I'm a second-year Artificial Intelligence student at Al-Khwarizmi University (AKHU) in Uzbekistan.
+## I'm a second-year Artificial Intelligence student at Al-Khwarizmi University (AKHU) in Uzbekistan.
 
-I have two years of hands-on programming experience and a strong passion for building intelligent, practical software.
+### I have two years of hands-on programming experience and a strong passion for building intelligent, practical software.
 
-I'm particularly interested in Artificial Intelligence, Machine Learning, Data Science, and Full-Stack Development. I enjoy turning ideas into working applications, from designing intuitive user interfaces to developing backend systems and deploying real-world products.
+### I'm particularly interested in Artificial Intelligence, Machine Learning, Data Science, and Full-Stack Development. I enjoy turning ideas into working applications, from designing intuitive user interfaces to developing backend systems and deploying real-world products.
 
-My long-term goal is to become an AI Engineer and build intelligent systems that solve meaningful problems and improve people's everyday lives.
+### My long-term goal is to become an AI Engineer and build intelligent systems that solve meaningful problems and improve people's everyday lives.
 
-- 🎓 Studying Artificial Intelligence at AKHU
-- 🚀 Building web platforms and Android applications
-- 🧠 Exploring Machine Learning and Data Science
-- 🌱 Currently improving my Django and SQL skills
-- 💡 Interested in startups, innovation and entrepreneurship
-- 🤝 Open to internships, collaborations and hackathons
-- 🎯 Working towards becoming an AI Engineer
-- 📍 Based in Uzbekistan
+<h3>
+  🎓 Studying Artificial Intelligence at AKHU<br>
+  🚀 Building web platforms and Android applications<br>
+  🧠 Exploring Machine Learning and Data Science<br>
+  🌱 Currently improving my Django and SQL skills<br>
+  💡 Interested in startups, innovation and entrepreneurship<br>
+  🤝 Open to internships, collaborations and hackathons<br>
+  🎯 Working towards becoming an AI Engineer<br>
+  📍 Based in Uzbekistan
+</h3>
 
 # 🌐 Connect With Me
 
-### [LinkedIn](https://www.linkedin.com/in/mirzobek-qurbanbayev-465a60392/) · [Telegram](https://t.me/miracle_1204) · [Resume](https://mirzobek1204.github.io/Portfolio_website/resume/Mirzobek-Qurbanbayev.pdf)
+## [LinkedIn](https://www.linkedin.com/in/mirzobek-qurbanbayev-465a60392/) · [Telegram](https://t.me/miracle_1204) · [Resume](https://mirzobek1204.github.io/Portfolio_website/resume/Mirzobek-Qurbanbayev.pdf)
 
 # 🚀 Featured Projects
 
-| Project | Description |
-| --- | --- |
-| **🍕 Qaroqchi Pizza** | Full-stack restaurant ordering platform with Android support |
-| **🎬 CINEMA** | Movie streaming platform for web and Android |
-| **🎯 Focus** | Personal habit tracker and productivity Android application |
-| **🎓 EduSphere** | Educational platform with intelligent peer matching |
-| **🏥 MedUZ** | Digital healthcare and appointment management platform |
-| **📊 MarketLens** | Interactive data analysis and visualization project |
-| **💰 MoneyMap** | Personal finance and expense tracking application |
+<table>
+  <tr><th><h3>Project</h3></th><th><h3>Description</h3></th></tr>
+  <tr><td><h3>🍕 Qaroqchi Pizza</h3></td><td><h3>Full-stack restaurant ordering platform with Android support</h3></td></tr>
+  <tr><td><h3>🎬 CINEMA</h3></td><td><h3>Movie streaming platform for web and Android</h3></td></tr>
+  <tr><td><h3>🎯 Focus</h3></td><td><h3>Personal habit tracker and productivity Android application</h3></td></tr>
+  <tr><td><h3>🎓 EduSphere</h3></td><td><h3>Educational platform with intelligent peer matching</h3></td></tr>
+  <tr><td><h3>🏥 MedUZ</h3></td><td><h3>Digital healthcare and appointment management platform</h3></td></tr>
+  <tr><td><h3>📊 MarketLens</h3></td><td><h3>Interactive data analysis and visualization project</h3></td></tr>
+  <tr><td><h3>💰 MoneyMap</h3></td><td><h3>Personal finance and expense tracking application</h3></td></tr>
+</table>
 
 # 💻 Tech Stack
 
-### Languages
+## Languages
 
-Python, C++, JavaScript, TypeScript, HTML, CSS
+### Python, C++, JavaScript, TypeScript, HTML, CSS
 
-### Frameworks
+## Frameworks
 
-React, Next.js, FastAPI, Node.js, Express.js, Tailwind CSS
+### React, Next.js, FastAPI, Node.js, Express.js, Tailwind CSS
 
-### Databases
+## Databases
 
-PostgreSQL, SQLite, MongoDB, Firebase
+### PostgreSQL, SQLite, MongoDB, Firebase
 
-### Tools
+## Tools
 
-Git, GitHub, VS Code, Render, Vercel, Neon
+### Git, GitHub, VS Code, Render, Vercel, Neon
 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
@@ -67,11 +70,15 @@ Git, GitHub, VS Code, Render, Vercel, Neon
 # 📊 GitHub Statistics
 
 <p align="center">
-  <img width="53%" alt="Mirzobek's public GitHub statistics" src="https://github-readme-stats.shion.dev/api?username=mirzobek1204&amp;theme=chartreuse-dark&amp;hide_border=true&amp;include_all_commits=false&amp;count_private=false">
-  <img width="45%" alt="Languages in my public repositories" src="https://github-readme-stats.shion.dev/api/top-langs/?username=mirzobek1204&amp;theme=chartreuse-dark&amp;hide_border=true&amp;include_all_commits=false&amp;count_private=false&amp;layout=compact">
+  <img width="100%" alt="Mirzobek's public GitHub statistics" src="https://github-readme-stats.shion.dev/api?username=mirzobek1204&amp;theme=chartreuse-dark&amp;hide_border=true&amp;include_all_commits=false&amp;count_private=false&amp;line_height=27&amp;border_radius=12">
 </p>
+
 <p align="center">
-  <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=mirzobek1204&amp;theme=chartreuse-dark&amp;hide_border=true">
+  <img width="100%" alt="Languages in my public repositories" src="https://github-readme-stats.shion.dev/api/top-langs/?username=mirzobek1204&amp;theme=chartreuse-dark&amp;hide_border=true&amp;include_all_commits=false&amp;count_private=false&amp;layout=compact&amp;card_width=390&amp;border_radius=12">
+</p>
+
+<p align="center">
+  <img width="100%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=mirzobek1204&amp;theme=chartreuse-dark&amp;hide_border=true&amp;border_radius=12">
 </p>
 
 <!-- Created with GPRM (https://gprm.itsvg.in/) and customized for Mirzobek Qurbanbayev. -->
